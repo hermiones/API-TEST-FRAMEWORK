@@ -59,4 +59,4 @@ pytest --html=reports/report.html --self-contained-html
 
 ## Notes
 - For CI/CD, publish the `allure-results` or `reports/` folder as artifacts.
-- For Docker, messaging, and observability integration, see the project documentation or ask for advanced setup.
+
