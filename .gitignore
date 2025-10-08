@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+allure-results/
+reports/
+.env
+*.log
+.idea/
+.vscode/
